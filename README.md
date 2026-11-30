@@ -23,11 +23,18 @@
 **AI/ML Virtual Intern — EduSkills / AICTE** · Jul–Sep 2025  
 Built a Random Forest fish-species classifier; reported accuracy: 97%.
 
+## Selected certifications
+
+- **Deep Learning for Natural Language Processing** — NPTEL / IIT Kharagpur · Apr 2026 · Elite Rank
+- **Data Science Essentials with Python** — Cisco Networking Academy · Oct 2026
+- [**Cloud Data Engineering**](https://coursera.org/verify/YE1R5UXD0WKW) — Duke University / Coursera · Oct 2025
+
 ## Toolkit
 
 **Languages:** Python, Java, SQL  
-**Backend &amp; data:** FastAPI, Spring Boot, Kafka, PostgreSQL, MySQL, MongoDB  
-**Also used:** React, Supabase, Docker, scikit-learn
+**Backend &amp; data:** FastAPI, Spring Boot, PostgreSQL, MySQL, MongoDB  
+**AI/ML:** Machine Learning, Deep Learning, GNNs, ESM-2, scikit-learn  
+**Also used:** React, Supabase, Docker
 
 I try to explain trade-offs, test what matters, and be clear about what is and is not verified.
 
