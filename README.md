@@ -38,4 +38,4 @@ Built a Random Forest fish-species classifier; reported accuracy: 97%.
 
 I try to explain trade-offs, test what matters, and be clear about what is and is not verified.
 
-[LinkedIn](https://linkedin.com/in/amitsaw) · More projects are pinned below.
+[Portfolio](https://amit-saw.github.io) · [LinkedIn](https://linkedin.com/in/amitsaw) · More projects are pinned below.
